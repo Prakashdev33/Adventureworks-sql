@@ -1,0 +1,17 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# SQL tooling
+*.bak
+*.ldf
+*.mdf
+*.rpt
+
+# Local / secrets
+*.env
+*.local
+connection*.config
